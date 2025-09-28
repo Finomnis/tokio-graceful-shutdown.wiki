@@ -1,6 +1,3 @@
-
-# Migration Guide: SubsystemHandle Parameter Change
-
 ## Overview
 This release changes `SubsystemHandle` parameters from owned values to mutable references (`&mut SubsystemHandle`). This is in-line with the already existing limitation that the handle may not be stored outside of the subsystem and must be dropped after the subsystem exits.
 
